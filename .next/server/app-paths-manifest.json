@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/dashboard/admin/drivers/page": "app/dashboard/admin/drivers/page.js",
+  "/dashboard/admin/page": "app/dashboard/admin/page.js",
+  "/dashboard/admin/routes/page": "app/dashboard/admin/routes/page.js",
+  "/dashboard/admin/students/page": "app/dashboard/admin/students/page.js",
+  "/dashboard/driver/page": "app/dashboard/driver/page.js",
+  "/dashboard/driver/trip-reports/page": "app/dashboard/driver/trip-reports/page.js",
+  "/dashboard/parent/attendance/page": "app/dashboard/parent/attendance/page.js",
+  "/dashboard/parent/page": "app/dashboard/parent/page.js",
+  "/dashboard/report-safety/page": "app/dashboard/report-safety/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js"
+}
